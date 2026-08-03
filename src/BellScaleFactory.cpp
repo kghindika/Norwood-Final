@@ -1,0 +1,4 @@
+
+
+#include "../include/BellScaleFactory.h"
+
